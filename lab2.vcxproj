@@ -129,8 +129,10 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
     <ClCompile Include="NOTE.cpp" />
+    <ClCompile Include="NoteBook.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="NoteBook.h" />
     <ClInclude Include="NOTE.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
