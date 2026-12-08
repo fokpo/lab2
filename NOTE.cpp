@@ -92,7 +92,7 @@ std::istream& operator>>(std::istream& in, NOTE& note) {
     std::cout << "Surname: "; std::getline(in >> std::ws, surname);
     std::cout << "Name: "; std::getline(in, name);
     while (true) {
-        std::cout << "Phone number (exactly 11 digits; spaces are allowed): ";
+        std::cout << "Phone number : ";
         if (!std::getline(in, phone)) return in;
         try {
             validatePhone(phone);
